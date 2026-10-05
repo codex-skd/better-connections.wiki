@@ -1,1 +1,1 @@
-Better Connections is a port of [BetterWalls](https://modrinth.com/mod/betterwalls) by Lemonnik6484 and JX_Snack, distributed under the AGPL-3.0-only license. Not affiliated with or endorsed by the original authors.
+Better Connections is by Stalking Dragons, licensed AGPL-3.0-only. It is a NeoForge port of BetterWalls by Lemonnik6484 and JX_Snack, extended with extra block/tag compatibility. See Credits and License.

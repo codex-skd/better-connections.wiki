@@ -1,6 +1,5 @@
-**[Home](Home)**
+[Home](Home)
 
 - [Connections](Connections)
-- [Credits and license](Credits-and-License)
-
-[Source code](https://github.com/codex-skd/better-connections) · [Issues](https://github.com/codex-skd/better-connections/issues)
+- [Compatibility](Compatibility)
+- [Credits and License](Credits-and-License)
