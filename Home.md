@@ -11,7 +11,7 @@ Issues: <https://github.com/codex-skd/better-connections/issues>
 | Minecraft | Loader | Version | Licence |
 | --- | --- | --- | --- |
 | 26.2 | NeoForge 26.2.0.57 | 1.1.0 | AGPL-3.0-only |
-| 26.1.2 | NeoForge 26.1.2.78 | 1.0.1 | AGPL-3.0-only |
+| 26.1.2 | NeoForge 26.1.2.84 | 1.0.1 | AGPL-3.0-only |
 | 1.21.1 | NeoForge 21.1.249 | 0.0.0-beta.2 | AGPL-3.0-only |
 
 ## At a glance
@@ -44,3 +44,7 @@ See [Connections](Connections) and [Compatibility](Compatibility).
 
 **This mod is AGPL-3.0-only, and it is a port.** The licensing has a documented complication you should
 read about — see [Credits and License](Credits-and-License).
+
+---
+
+Better Connections is by Stalking Dragons, licensed AGPL-3.0-only. It is a NeoForge port of BetterWalls by Lemonnik6484 and JX_Snack, extended with extra block/tag compatibility. See Credits and License.
