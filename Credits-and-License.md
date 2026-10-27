@@ -27,6 +27,8 @@ compatibility — of:
 
 The port was created in **July 2026** from the then-current upstream source.
 
+Fabric builds for Minecraft 1.21.1, 26.1.2 and 26.2 were added in **October 2026** from the NeoForge port: same connection rules, same licence.
+
 ## The licensing basis, and a known discrepancy
 
 BetterWalls is published under **AGPL-3.0 on both of its distribution pages** — Modrinth and

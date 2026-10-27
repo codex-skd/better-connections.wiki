@@ -9,11 +9,13 @@
 | NeoForge | 1.21.1 | Yes — 21.1.249+ |
 | NeoForge | 26.1.2 | Yes — 26.1.2.78 |
 | NeoForge | 26.2 | Yes — 26.2.0.57 |
-| Fabric | any | **No** |
+| Fabric | 1.21.1 | Yes — Loader 0.19.5+ (beta) |
+| Fabric | 26.1.2 | Yes — Loader 0.19.5+ (beta) |
+| Fabric | 26.2 | Yes — Loader 0.19.5+ (beta) |
 
 ## Dependencies
 
-**None.** Better Connections declares only `minecraft` and the loader. Nothing else is required.
+**None.** Better Connections declares only `minecraft` and the loader. Nothing else is required — the Fabric builds do **not** need Fabric API either.
 
 ## Modded blocks work automatically
 
@@ -45,9 +47,10 @@ treat it as that block type.
 
 | Branch | Version | Note |
 | --- | --- | --- |
-| 1.21.1 | `0.0.0-beta.2` | **Beta** — older line. |
+| 1.21.1 | `0.0.0-beta.3` | **Beta** — older line. |
 | 26.1.2 | 1.0.1 | Released |
 | 26.2 | 1.1.0 | Released |
+| 1.21.1, 26.1.2, 26.2 (Fabric) | 0.0.0-beta.1 | **Beta** — first Fabric builds, same connection rules. |
 
 The 1.21.1 branch is a beta and a version behind the others, as expected for the oldest supported line.
 
