@@ -27,7 +27,7 @@ compatibility — of:
 
 The port was created in **July 2026** from the then-current upstream source.
 
-Fabric builds for Minecraft 1.21.1, 26.1.2 and 26.2 were added in **October 2026** from the NeoForge port: same connection rules, same licence.
+Fabric builds for Minecraft 1.21.1, 26.1.2 and 26.2 were added in **October 2026** from the NeoForge port: same connection rules, same licence. Forge builds (1.21.1, 26.1.2, 26.2 and 26.3) and Minecraft 26.3 builds for NeoForge and Fabric followed in the same month.
 
 ## The licensing basis, and a known discrepancy
 

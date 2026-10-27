@@ -9,9 +9,15 @@
 | NeoForge | 1.21.1 | Yes — 21.1.249+ |
 | NeoForge | 26.1.2 | Yes — 26.1.2.78 |
 | NeoForge | 26.2 | Yes — 26.2.0.57 |
+| NeoForge | 26.3 | Yes — 26.3.0.26-beta (beta) |
 | Fabric | 1.21.1 | Yes — Loader 0.19.5+ (beta) |
 | Fabric | 26.1.2 | Yes — Loader 0.19.5+ (beta) |
 | Fabric | 26.2 | Yes — Loader 0.19.5+ (beta) |
+| Fabric | 26.3 | Yes — Loader 0.19.5+ (beta) |
+| Forge | 1.21.1 | Yes — 52.1.16+ (beta) |
+| Forge | 26.1.2 | Yes — 64.1.4+ (beta) |
+| Forge | 26.2 | Yes — 65.1.4+ (beta) |
+| Forge | 26.3 | Yes — 66.0.11+ (beta) |
 
 ## Dependencies
 
@@ -50,7 +56,9 @@ treat it as that block type.
 | 1.21.1 | `0.0.0-beta.3` | **Beta** — older line. |
 | 26.1.2 | 1.0.1 | Released |
 | 26.2 | 1.1.0 | Released |
-| 1.21.1, 26.1.2, 26.2 (Fabric) | 0.0.0-beta.1 | **Beta** — first Fabric builds, same connection rules. |
+| 26.3 (NeoForge) | 0.0.0-beta.1 | **Beta** — first 26.3 build, same connection rules. |
+| 1.21.1, 26.1.2, 26.2, 26.3 (Fabric) | 0.0.0-beta.1 | **Beta** — first Fabric builds, same connection rules. |
+| 1.21.1, 26.1.2, 26.2, 26.3 (Forge) | 0.0.0-beta.1 | **Beta** — first Forge builds, same connection rules. |
 
 The 1.21.1 branch is a beta and a version behind the others, as expected for the oldest supported line.
 

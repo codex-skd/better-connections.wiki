@@ -1,1 +1,1 @@
-Better Connections is by Stalking Dragons, licensed AGPL-3.0-only. It is a NeoForge and Fabric port of BetterWalls by Lemonnik6484 and JX_Snack, extended with extra block/tag compatibility. See Credits and License.
+Better Connections is by Stalking Dragons, licensed AGPL-3.0-only. It is a NeoForge, Fabric and Forge port of BetterWalls by Lemonnik6484 and JX_Snack, extended with extra block/tag compatibility. See Credits and License.
