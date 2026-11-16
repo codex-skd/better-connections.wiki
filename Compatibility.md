@@ -57,7 +57,8 @@ treat it as that block type.
 | 26.1.2 | 1.0.1 | Released |
 | 26.2 | 1.1.0 | Released |
 | 26.3 (NeoForge) | 0.0.0-beta.1 | **Beta** — first 26.3 build, same connection rules. |
-| 1.21.1, 26.1.2, 26.2, 26.3 (Fabric) | 0.0.0-beta.1 | **Beta** — first Fabric builds, same connection rules. |
+| 1.21.1, 26.1.2, 26.2 (Fabric) | 0.0.0-beta.2 | **Beta** — same connection rules. |
+| 26.3 (Fabric) | 0.0.0-beta.1 | **Beta** — first Fabric build, same connection rules. |
 | 1.21.1, 26.1.2, 26.2, 26.3 (Forge) | 0.0.0-beta.1 | **Beta** — first Forge builds, same connection rules. |
 
 The 1.21.1 branch is a beta and a version behind the others, as expected for the oldest supported line.

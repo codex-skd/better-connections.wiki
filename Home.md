@@ -15,9 +15,9 @@ Issues: <https://github.com/codex-skd/better-connections/issues>
 | 26.1.2 | NeoForge 26.1.2.84 | 1.0.1 | AGPL-3.0-only |
 | 1.21.1 | NeoForge 21.1.259 | 0.0.0-beta.3 | AGPL-3.0-only |
 | 26.3 | Fabric Loader 0.19.5+ | 0.0.0-beta.1 | AGPL-3.0-only |
-| 26.2 | Fabric Loader 0.19.5+ | 0.0.0-beta.1 | AGPL-3.0-only |
-| 26.1.2 | Fabric Loader 0.19.5+ | 0.0.0-beta.1 | AGPL-3.0-only |
-| 1.21.1 | Fabric Loader 0.19.5+ | 0.0.0-beta.1 | AGPL-3.0-only |
+| 26.2 | Fabric Loader 0.19.5+ | 0.0.0-beta.2 | AGPL-3.0-only |
+| 26.1.2 | Fabric Loader 0.19.5+ | 0.0.0-beta.2 | AGPL-3.0-only |
+| 1.21.1 | Fabric Loader 0.19.5+ | 0.0.0-beta.2 | AGPL-3.0-only |
 | 26.3 | Forge 66.0.11+ | 0.0.0-beta.1 | AGPL-3.0-only |
 | 26.2 | Forge 65.1.4+ | 0.0.0-beta.1 | AGPL-3.0-only |
 | 26.1.2 | Forge 64.1.4+ | 0.0.0-beta.1 | AGPL-3.0-only |

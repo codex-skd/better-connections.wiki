@@ -14,7 +14,7 @@ version as a network service, you owe the corresponding source to your users.
 
 ## This is a port
 
-Better Connections is a **derivative work** — a Fabric-to-NeoForge port, with additional block and tag
+Better Connections is a **derivative work** — a port of the original Fabric mod to NeoForge, Fabric and Forge, with additional block and tag
 compatibility — of:
 
 | | |
