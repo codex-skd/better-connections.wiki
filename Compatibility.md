@@ -56,9 +56,9 @@ treat it as that block type.
 | Branch | Version | Note |
 | --- | --- | --- |
 | 1.21.1 | `0.0.0-beta.3` | **Beta** — older line. |
-| 26.1.2 | 1.0.4 | Released |
-| 26.2 | 1.1.3 | Released |
-| 26.3 (NeoForge) | 0.0.0-beta.4 | **Beta** — first 26.3 build, same connection rules. |
+| 26.1.2 | 1.0.5 | Released |
+| 26.2 | 1.1.4 | Released |
+| 26.3 (NeoForge) | 0.0.0-beta.5 | **Beta** — first 26.3 build, same connection rules. |
 | 1.21.1, 26.1.2, 26.2 (Fabric) | 0.0.0-beta.2 | **Beta** — same connection rules. |
 | 1.20.1 (Fabric) | 0.0.0-beta.1 | **Beta** — first 1.20.1 build, same connection rules. |
 | 26.3 (Fabric) | 0.0.0-beta.1 | **Beta** — first Fabric build, same connection rules. |

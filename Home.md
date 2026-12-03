@@ -10,9 +10,9 @@ Issues: <https://github.com/codex-skd/better-connections/issues>
 
 | Minecraft | Loader | Version | Licence |
 | --- | --- | --- | --- |
-| 26.3 | NeoForge 26.3.0.26-beta | 0.0.0-beta.4 | AGPL-3.0-only |
-| 26.2 | NeoForge 26.2.0.57 | 1.1.3 | AGPL-3.0-only |
-| 26.1.2 | NeoForge 26.1.2.84 | 1.0.4 | AGPL-3.0-only |
+| 26.3 | NeoForge 26.3.0.26-beta | 0.0.0-beta.5 | AGPL-3.0-only |
+| 26.2 | NeoForge 26.2.0.57 | 1.1.4 | AGPL-3.0-only |
+| 26.1.2 | NeoForge 26.1.2.84 | 1.0.5 | AGPL-3.0-only |
 | 1.21.1 | NeoForge 21.1.259 | 0.0.0-beta.3 | AGPL-3.0-only |
 | 26.3 | Fabric Loader 0.19.5+ | 0.0.0-beta.1 | AGPL-3.0-only |
 | 26.2 | Fabric Loader 0.19.5+ | 0.0.0-beta.2 | AGPL-3.0-only |
