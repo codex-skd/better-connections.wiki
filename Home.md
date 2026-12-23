@@ -23,7 +23,8 @@ Issues: <https://github.com/codex-skd/better-connections/issues>
 | 26.2 | Forge 65.1.4+ | 0.0.0-beta.4 | AGPL-3.0-only |
 | 26.1.2 | Forge 64.1.4+ | 0.0.0-beta.4 | AGPL-3.0-only |
 | 1.21.1 | Forge 52.1.16+ | 0.0.0-beta.1 | AGPL-3.0-only |
-| 1.20.1 | Forge 47.4.23+ | 0.0.0-beta.1 | AGPL-3.0-only |
+| 1.20.1 | Forge 47.4.23+ | 0.0.0-beta.2 | AGPL-3.0-only |
+| 1.19.2 | Forge 43.2.3+ | 0.0.0-beta.2 | AGPL-3.0-only |
 
 ## At a glance
 
