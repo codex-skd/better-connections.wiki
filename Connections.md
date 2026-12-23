@@ -33,4 +33,4 @@ Only add blocks that really are walls, fences, fence gates or wall signs: those 
 
 ## How it works
 
-Three mixins extend the vanilla connection checks: `FenceBlock#connectsTo`, `IronBarsBlock#attachsTo` and `WallBlock#connectsTo`. When the vanilla check says "no", the mod checks the rules above and returns "yes" if one matches. Nothing is stored in the world, so removing the mod simply returns to the vanilla connections the next time the blocks update.
+Three mixins extend the vanilla connection checks: `FenceBlock#connectsTo`, `IronBarsBlock#attachsTo` and `WallBlock#connectsTo`. When the vanilla check says "no", the mod checks the rules above and returns "yes" if one matches. The connections store nothing in the world, so removing the mod simply returns to the vanilla connections the next time the blocks update.

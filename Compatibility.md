@@ -36,7 +36,7 @@ The connections are driven by **vanilla block tags**:
 | `minecraft:walls` | blocks treated as walls |
 | `minecraft:wall_signs` | blocks treated as wall signs |
 
-**This is the reason the mod is six classes rather than a hundred.** Because the rule is "connect
+Because the rule is "connect
 anything in these tags", a modded fence connects to a modded wall without Better Connections knowing
 either mod exists, and without anyone maintaining a hardcoded list.
 
@@ -56,7 +56,7 @@ treat it as that block type.
 | Branch | Version | Note |
 | --- | --- | --- |
 | 1.21.1 | `0.0.0-beta.3` | **Beta** — older line. |
-| 26.1.2 | 1.0.5 | Released |
+| 26.1.2 | 1.1.0 | Released — adds [mixed slabs](Mixed-Slabs) |
 | 26.2 | 1.1.4 | Released |
 | 26.3 (NeoForge) | 0.0.0-beta.5 | **Beta** — first 26.3 build, same connection rules. |
 | 1.21.1, 26.1.2, 26.2 (Fabric) | 0.0.0-beta.2 | **Beta** — same connection rules. |
@@ -69,12 +69,16 @@ The 1.21.1 branch is a beta and a version behind the others, as expected for the
 
 ## Performance
 
-Negligible. Three mixins that alter block connection state — work done when a block is placed or when
+Negligible. The connection mixins only alter block connection state — work done when a block is placed or when
 neighbours change, not per frame.
 
 ## Content added
 
-None. No blocks, items or recipes. Removing the JAR leaves saves untouched and only restores vanilla's
+No items or recipes. NeoForge 26.1.2 from 1.1.0 registers one block, `better_connections:mixed_slab`, so
+that version must be installed on both the client and the server, and **removing the JAR deletes the
+mixed slabs already placed**. See [Mixed Slabs](Mixed-Slabs).
+
+The other versions add no content: removing the JAR leaves saves untouched and only restores vanilla's
 connection gaps.
 
 ## A note on mixins
