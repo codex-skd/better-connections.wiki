@@ -10,6 +10,7 @@
 | NeoForge | 26.1.2 | Yes — 26.1.2.84 |
 | NeoForge | 26.2 | Yes — 26.2.0.57 |
 | NeoForge | 26.3 | Yes — 26.3.0.26-beta (beta) |
+| NeoForge | 26.4.1 | Yes — 26.4.1.5-beta+ (beta) |
 | Fabric | 1.21.1 | Yes — Loader 0.19.5+ (beta) |
 | Fabric | 1.20.1 | Yes — Loader 0.19.5+ (beta) |
 | Fabric | 26.1.2 | Yes — Loader 0.19.5+ (beta) |
@@ -17,6 +18,7 @@
 | Fabric | 26.3 | Yes — Loader 0.19.5+ (beta) |
 | Forge | 1.21.1 | Yes — 52.1.16+ (beta) |
 | Forge | 1.20.1 | Yes — 47.4.23+ (beta) |
+| Forge | 1.19.2 | Yes — 43.2.3+ (beta) |
 | Forge | 26.1.2 | Yes — 64.1.4+ (beta) |
 | Forge | 26.2 | Yes — 65.1.4+ (beta) |
 | Forge | 26.3 | Yes — 66.0.11+ (beta) |
@@ -55,18 +57,16 @@ treat it as that block type.
 
 | Branch | Version | Note |
 | --- | --- | --- |
-| 1.21.1 | `0.0.0-beta.3` | **Beta** — older line. |
-| 26.1.2 | 1.1.0 | Released — adds [mixed slabs](Mixed-Slabs) |
-| 26.2 | 1.1.4 | Released |
-| 26.3 (NeoForge) | 0.0.0-beta.5 | **Beta** — first 26.3 build, same connection rules. |
-| 1.21.1, 26.1.2, 26.2 (Fabric) | 0.0.0-beta.2 | **Beta** — same connection rules. |
-| 1.20.1 (Fabric) | 0.0.0-beta.1 | **Beta** — first 1.20.1 build, same connection rules. |
-| 26.3 (Fabric) | 0.0.0-beta.1 | **Beta** — first Fabric build, same connection rules. |
-| 26.1.2, 26.2, 26.3 (Forge) | 0.0.0-beta.4 | **Beta** — same connection rules. |
-| 1.21.1 (Forge) | 0.0.0-beta.1 | **Beta** — first Forge build, same connection rules. |
-| 1.20.1, 1.19.2 (Forge) | 0.0.0-beta.2 | **Beta** — fixes a startup crash in 0.0.0-beta.1, same connection rules. |
-
-The 1.21.1 branch is a beta and a version behind the others, as expected for the oldest supported line.
+| 26.4.1 (NeoForge) | 0.0.0-beta.1 | **Beta** — first 26.4.1 build, includes [mixed slabs](Mixed-Slabs) |
+| 26.3 (NeoForge) | 0.0.0-beta.6 | **Beta** — adds [mixed slabs](Mixed-Slabs) |
+| 26.2 (NeoForge) | 1.2.0 | Released — adds [mixed slabs](Mixed-Slabs) |
+| 26.1.2 (NeoForge) | 1.1.0 | Released — adds [mixed slabs](Mixed-Slabs) |
+| 1.21.1 (NeoForge) | 0.0.0-beta.6 | **Beta** — adds [mixed slabs](Mixed-Slabs) |
+| 26.1.2, 26.2, 26.3 (Forge) | 0.0.0-beta.5 | **Beta** — adds [mixed slabs](Mixed-Slabs) |
+| 1.21.1 (Forge) | 0.0.0-beta.4 | **Beta** — adds [mixed slabs](Mixed-Slabs) |
+| 1.20.1, 1.19.2 (Forge) | 0.0.0-beta.3 | **Beta** — adds [mixed slabs](Mixed-Slabs) |
+| 1.21.1, 26.1.2, 26.2 (Fabric) | 0.0.0-beta.2 | **Beta** — connections only |
+| 1.20.1, 26.3 (Fabric) | 0.0.0-beta.1 | **Beta** — connections only |
 
 ## Performance
 
@@ -75,11 +75,11 @@ neighbours change, not per frame.
 
 ## Content added
 
-No items or recipes. NeoForge 26.1.2 from 1.1.0 registers one block, `better_connections:mixed_slab`, so
-that version must be installed on both the client and the server, and **removing the JAR deletes the
+No items or recipes. The NeoForge and Forge builds with mixed slabs register one block, `better_connections:mixed_slab`, so
+they must be installed on both the client and the server, and **removing the JAR deletes the
 mixed slabs already placed**. See [Mixed Slabs](Mixed-Slabs).
 
-The other versions add no content: removing the JAR leaves saves untouched and only restores vanilla's
+The Fabric versions add no content: removing the JAR leaves saves untouched and only restores vanilla's
 connection gaps.
 
 ## A note on mixins

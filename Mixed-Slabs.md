@@ -1,6 +1,17 @@
 # Mixed Slabs
 
-> Applies to NeoForge 26.1.2, from version 1.1.0. Other versions do not have this feature yet.
+> Available on NeoForge and Forge. The Fabric builds do not have this feature yet.
+
+| Loader | Minecraft | From version |
+| --- | --- | --- |
+| NeoForge | 26.4.1 | 0.0.0-beta.1 |
+| NeoForge | 26.3 | 0.0.0-beta.6 |
+| NeoForge | 26.2 | 1.2.0 |
+| NeoForge | 26.1.2 | 1.1.0 |
+| NeoForge | 1.21.1 | 0.0.0-beta.6 |
+| Forge | 26.1.2, 26.2, 26.3 | 0.0.0-beta.5 |
+| Forge | 1.21.1 | 0.0.0-beta.4 |
+| Forge | 1.20.1, 1.19.2 | 0.0.0-beta.3 |
 
 In vanilla, only two identical slabs can share a block. With Better Connections, the free half of a slab
 accepts a slab of any other material.
